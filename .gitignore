@@ -1,0 +1,11 @@
+﻿venv/
+__pycache__/
+*.pyc
+*.pyo
+models/*.pt
+output/
+input/images/*
+input/videos/*
+.vscode/
+.idea/
+.DS_Store
